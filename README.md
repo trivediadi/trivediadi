@@ -4,10 +4,10 @@
   <p>B.Tech CS (2026) • Building async APIs, RAG pipelines, and full-stack AI apps</p>
 
   <!-- Contact & Social Badges -->
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN">
+  <a href="https://www.linkedin.com/in/aditya-raj-trivedi-884545330/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR-EMAIL">
+  <a href="mailto:rajtrivediaditya@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
@@ -34,8 +34,8 @@
 ---
 
 ### Featured Projects
-- **[Nexus Thread](https://github.com/YOUR-USERNAME/nexus-thread)** — Full-stack AI forum featuring JWT auth, nested comments, cached AI summarization (`gemini-3.5-flash-lite`), and semantic vector search via `pgvector`.
-- **[YouTube Chatbot Chrome Extension](https://github.com/YOUR-USERNAME/youtube-chatbot)** — Real-time video Q&A extension powered by FastAPI, LangChain, OpenAI embeddings, and FAISS.
+- **[Nexus Thread](https://github.com/trivediadi/nexus-thread)** — Full-stack AI forum featuring JWT auth, nested comments, cached AI summarization (`gemini-3.5-flash-lite`), and semantic vector search via `pgvector`.
+- **[YouTube Chatbot Chrome Extension](https://github.com/trivedadi/youtube-chatbot)** — Real-time video Q&A extension powered by FastAPI, LangChain, OpenAI embeddings, and FAISS.
 
 ---
 
