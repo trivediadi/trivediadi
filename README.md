@@ -34,15 +34,15 @@
 ---
 
 ### Featured Projects
-- **[Nexus Thread](https://github.com/trivediadi/nexus-thread)** — Full-stack AI forum featuring JWT auth, nested comments, cached AI summarization (`gemini-3.5-flash-lite`), and semantic vector search via `pgvector`.
-- **[YouTube Chatbot Chrome Extension](https://github.com/trivedadi/youtube-chatbot)** — Real-time video Q&A extension powered by FastAPI, LangChain, OpenAI embeddings, and FAISS.
+- **[Nexus Thread](https://github.com/trivediadi/Nexus-Thread)** — Full-stack AI forum featuring JWT auth, nested comments, cached AI summarization (`gemini-3.5-flash-lite`), and semantic vector search via `pgvector`.
+- **[YouTube Chatbot Chrome Extension](https://github.com/trivediadi/Youtube-Chatbot-Chrome-Extension)** — Real-time video Q&A extension powered by FastAPI, LangChain, OpenAI embeddings, and FAISS.
 
 ---
 
 ### GitHub Activity
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=trivediadi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trivediadi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 <!--
 **trivediadi/trivediadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
